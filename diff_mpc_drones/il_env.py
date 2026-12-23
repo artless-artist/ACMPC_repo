@@ -27,8 +27,7 @@ from torch import optim
 from torch.nn.utils import parameters_to_vector
 from scipy import interpolate
 
-sys.path.append(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-import drone
+from diff_mpc_drones import drone
 
 
 

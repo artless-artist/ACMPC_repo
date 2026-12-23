@@ -1,13 +1,6 @@
-import sys
 import os
 
-DRONE_PATH = "<YOUR_ACMPC_FOLDER>/diff_mpc_drones/"
-
-
-sys.path.append(DRONE_PATH)
-
-import drone
-import il_env
+from diff_mpc_drones import drone, il_env
 
 from typing import Callable, Dict, List, Optional, Tuple, Type, Union
 
