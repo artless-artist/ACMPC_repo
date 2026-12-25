@@ -57,6 +57,8 @@ git submodule update --init --recursive
 
 ### 2. 配置 conda 环境（WSL2，Python 3.11）
 
+已经将本机正常运行的环境导出为requirements.txt，可以使用`pip install -r requirements.txt`安装，但注意要先进行修改gym的操作
+
 ```bash
 conda create -n acmpc python=3.11 -y
 conda activate acmpc
